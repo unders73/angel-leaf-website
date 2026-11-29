@@ -193,19 +193,21 @@ html[data-view="mobile"] .page{max-width:430px;padding:14px 22px;grid-template-r
  </div></section>
  <section class="range" id="range-hidden" data-current="false" aria-labelledby="title-hidden"><h2 class="range-title" id="title-hidden">Hidden Details</h2><div class="range-books">
  <figure class="book">
-  <div class="cover-window"><img class="cover-art" src="assets/colouring/wonders-of-the-world-corrected-20261111.webp" alt="Wonders of the World — approved black cover with rectangular illustrations"><span class="watermark">Coming Soon</span></div>
-  <figcaption><h3>Wonders of<br>the World</h3><p>A nostalgic colouring book</p></figcaption>
+  <div class="cover-window"><img class="cover-art" src="assets/colouring/wonders-of-the-world-corrected-20261111.webp" alt="Wonders of the World — approved black cover with rectangular illustrations"></div>
+  <figcaption><h3><a class="book-purchase" href="book-wonders-of-the-world.html" aria-label="Wonders of the World — choose your Amazon store">Wonders of<br>the World</a></h3><p>Available on Amazon</p></figcaption>
  </figure> <figure class="book">
-  <div class="cover-window"><img class="cover-art" src="assets/colouring/fairground-memories-corrected-20261111.webp" alt="Fairground Memories — approved grey cover with oval illustrations"><span class="watermark">Coming Soon</span></div>
-  <figcaption><h3>Fairground<br>Memories</h3><p>A nostalgic colouring book</p></figcaption>
+  <div class="cover-window"><img class="cover-art" src="assets/colouring/fairground-memories-corrected-20261111.webp" alt="Fairground Memories — approved grey cover with oval illustrations"></div>
+  <figcaption><h3><a class="book-purchase" href="book-fairground-memories.html" aria-label="Fairground Memories — choose your Amazon store">Fairground<br>Memories</a></h3><p>Available on Amazon</p></figcaption>
  </figure> </div></section>
 </section>
-<p class="closing"><span>More to discover, coming soon.</span></p>
+<p class="closing"><span>Choose a book to find your Amazon store.</span></p>
 </main>
 <script>
 const rangeTabs=[...document.querySelectorAll('.range-tab')];
 const ranges=[...document.querySelectorAll('.range')];
-if(location.hash==='#range-curious')chooseRange('curious');
+function selectHashRange(){const key=location.hash.replace('#range-','');if(['gentle','curious','hidden'].includes(key))chooseRange(key);}
+selectHashRange();
+window.addEventListener('hashchange',selectHashRange);
 function chooseRange(key,focus=false){
  rangeTabs.forEach(tab=>{const selected=tab.dataset.range===key;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;if(selected&&focus)tab.focus();});
  ranges.forEach(range=>range.dataset.current=String(range.id==='range-'+key));

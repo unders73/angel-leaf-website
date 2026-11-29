@@ -192,6 +192,38 @@
       "Sweden": "https://www.amazon.se/dp/B0HSLBN4MK",
       "Belgium": "https://www.amazon.com.be/dp/B0HSLBN4MK",
       "Japan": "https://www.amazon.co.jp/dp/B0HSLBN4MK"
+    },
+    "wonders-of-the-world": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HT852FTY",
+      "United States": "https://www.amazon.com/dp/B0HT852FTY",
+      "Canada": "https://www.amazon.ca/dp/B0HT852FTY",
+      "Australia": "https://www.amazon.com.au/dp/B0HT852FTY",
+      "Ireland": "https://www.amazon.ie/dp/B0HT852FTY",
+      "Germany": "https://www.amazon.de/dp/B0HT852FTY",
+      "France": "https://www.amazon.fr/dp/B0HT852FTY",
+      "Spain": "https://www.amazon.es/dp/B0HT852FTY",
+      "Italy": "https://www.amazon.it/dp/B0HT852FTY",
+      "Netherlands": "https://www.amazon.nl/dp/B0HT852FTY",
+      "Poland": "https://www.amazon.pl/dp/B0HT852FTY",
+      "Sweden": "https://www.amazon.se/dp/B0HT852FTY",
+      "Belgium": "https://www.amazon.com.be/dp/B0HT852FTY",
+      "Japan": "https://www.amazon.co.jp/dp/B0HT852FTY"
+    },
+    "fairground-memories": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HT7ZNBLH",
+      "United States": "https://www.amazon.com/dp/B0HT7ZNBLH",
+      "Canada": "https://www.amazon.ca/dp/B0HT7ZNBLH",
+      "Australia": "https://www.amazon.com.au/dp/B0HT7ZNBLH",
+      "Ireland": "https://www.amazon.ie/dp/B0HT7ZNBLH",
+      "Germany": "https://www.amazon.de/dp/B0HT7ZNBLH",
+      "France": "https://www.amazon.fr/dp/B0HT7ZNBLH",
+      "Spain": "https://www.amazon.es/dp/B0HT7ZNBLH",
+      "Italy": "https://www.amazon.it/dp/B0HT7ZNBLH",
+      "Netherlands": "https://www.amazon.nl/dp/B0HT7ZNBLH",
+      "Poland": "https://www.amazon.pl/dp/B0HT7ZNBLH",
+      "Sweden": "https://www.amazon.se/dp/B0HT7ZNBLH",
+      "Belgium": "https://www.amazon.com.be/dp/B0HT7ZNBLH",
+      "Japan": "https://www.amazon.co.jp/dp/B0HT7ZNBLH"
     }
   },
   "international_routes": {
