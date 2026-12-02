@@ -12,3 +12,45 @@ html[data-view="mobile"] .colouring-purchase .page{padding:0 24px 17px;grid-temp
 @container book-page (max-width:700px){.colouring-purchase .masthead{grid-template-columns:1fr}.colouring-purchase .brand{width:165px;top:18px;height:calc(100% - 23px)}.colouring-purchase .back{font-size:10px;padding:6px 7px;z-index:1}.colouring-purchase .head-links{display:none}.colouring-purchase .hero{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) 17px;gap:0;padding:0}.colouring-purchase .intro{grid-row:auto;text-align:center;align-self:center;padding:5px 0 2px}.colouring-purchase .eyebrow,.colouring-purchase .tagline,.colouring-purchase .features{display:none}.colouring-purchase h1{display:block;font-size:clamp(25px,7.3cqw,33px);line-height:1.05;letter-spacing:-.025em}.colouring-purchase .series{display:table;margin:6px auto 3px;padding:0;border:0;font-size:17px;line-height:1.2}.colouring-purchase .gallery{padding:7px 0 4px}.colouring-purchase .gallery .art-button{height:100%;width:auto;max-width:82%;max-height:100%;position:relative;left:auto;right:auto;top:auto;aspect-ratio:var(--cover-ratio)}.colouring-purchase .gallery-tip{font-size:10px;line-height:1.1}.colouring-purchase .market{padding:8px 0 0;gap:5px}.colouring-purchase .market h2{font-size:clamp(19px,5.5cqw,23px);height:31px;padding:3px 0;margin:0;letter-spacing:-.03em}.colouring-purchase .market-help{font-size:10px}.colouring-purchase .countries{gap:6px;margin-top:1px}.colouring-purchase .country{border-radius:10px;font-size:clamp(10px,2.8cqw,12px);padding:4px 2px;grid-template-rows:24px 1fr;gap:2px}.colouring-purchase .country .flag{width:32px;height:22px}.colouring-purchase .store-footer-space{height:4px}}
 @container book-page (max-width:700px) and (max-height:650px){.colouring-purchase .brand{width:145px;top:15px;height:calc(100% - 19px)}.colouring-purchase h1{font-size:25px}.colouring-purchase .series{font-size:15px;margin:4px auto 1px}.colouring-purchase .intro{padding:2px 0}.colouring-purchase .gallery{padding:5px 0 2px}.colouring-purchase .gallery-tip{font-size:9px}.colouring-purchase .market h2{font-size:19px;height:28px}.colouring-purchase .market{gap:4px}.colouring-purchase .country{font-size:10px}.colouring-purchase .shop-dialog[open]{padding:16px}}
 @media(max-width:350px){.colouring-purchase .page{padding:0 19px 14px}.colouring-purchase .page:before{border-image-width:29px}}
+
+/* Equal outer tracks place the cover on the centre line of the entire page. */
+@container book-page (min-width:701px) {
+  .colouring-purchase .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 34%) minmax(0, 1fr);
+    column-gap: 3%;
+    padding-inline: 1%;
+  }
+  .colouring-purchase .intro { grid-column: 1; }
+  .colouring-purchase .gallery,
+  .colouring-purchase .gallery-tip,
+  .colouring-purchase .preview-action { grid-column: 2; }
+  .colouring-purchase .gallery .art-button { max-width: 100%; }
+}
+
+/* A short landscape phone keeps the cover in the middle and stores beside it. */
+@media (orientation:landscape) and (max-height:510px) and (max-width:1000px) {
+  .colouring-purchase .page {
+    padding: 0 3% 10px;
+    grid-template-columns: 32% 36% 32%;
+    grid-template-rows: 52px minmax(0, 1fr);
+  }
+  .colouring-purchase .masthead { grid-column: 1 / -1; }
+  .colouring-purchase .brand { top: 5px; height: 42px; width: 135px; }
+  .colouring-purchase .head-links { display:none; }
+  .colouring-purchase .hero { grid-column: 1 / 3; grid-row: 2; grid-template-columns: minmax(0,32fr) minmax(0,36fr); grid-template-rows: minmax(0,1fr) 21px; gap:0; padding:0; }
+  .colouring-purchase .intro { grid-column:1; grid-row:1 / -1; text-align:left; padding-inline:10% 4%; }
+  .colouring-purchase .intro h1 { display:block; font-size:clamp(20px,3.3vw,32px); }
+  .colouring-purchase .intro .series { margin:8px 0; font-size:15px; }
+  .colouring-purchase .eyebrow, .colouring-purchase .features, .colouring-purchase .tagline { display:none; }
+  .colouring-purchase .gallery, .colouring-purchase .preview-action, .colouring-purchase .gallery-tip { grid-column:2; }
+  .colouring-purchase .gallery { grid-row:1; padding:3px 8px; }
+  .colouring-purchase .gallery .art-button { max-width:100%; }
+  .colouring-purchase .market { grid-column:3; grid-row:2; padding:4px 0 0 6%; grid-template-rows:auto auto minmax(0,1fr) 3px; gap:3px; }
+  .colouring-purchase .market h2 { font-size:clamp(13px,2vw,18px); height:23px; transform:none; }
+  .colouring-purchase .market-help { font-size:9px; }
+  .colouring-purchase .countries { gap:4px; }
+  .colouring-purchase .country { grid-template-columns:1fr; grid-template-rows:20px auto; place-content:center; justify-items:center; text-align:center; padding:2px; gap:3px; min-height:0; border-radius:7px; }
+  .colouring-purchase .country-name { font:700 clamp(8px,1.3vw,11px)/1.1 Arial,sans-serif; }
+  .colouring-purchase .country .flag,.colouring-purchase .country .globe { width:24px; height:18px; }
+  .colouring-purchase .country .arrow { display:none; }
+}

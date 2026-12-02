@@ -10,8 +10,9 @@
 <link rel="stylesheet" href="assets/book-detail.css?v=border-back-20261107">
 <!-- Metricool website analytics -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ef2a3f388c068fb5308edbf66da652e0"})});</script>
+<link rel="stylesheet" href="assets/preview-draft.css">
 </head>
-<body data-book="world-literacy" style="--frame:url('books/world-literacy/frame.webp');--band:#e45b60;--edge:#285aa8;--wash:#eef5ff;--eyebrow:#70bbf0;--series-max:42px;--series-mobile:26px">
+<body class="gallery-preview" data-book="world-literacy" style="--frame:url('books/world-literacy/frame.webp');--band:#e45b60;--edge:#285aa8;--wash:#eef5ff;--eyebrow:#70bbf0;--series-max:42px;--series-mobile:26px">
 <main class="page">
 <header class="masthead">
 <a class="back" href="learning.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 5-7 7 7 7M7 12h14"/></svg><span>Back<span class="full"> to collection</span></span></a>
@@ -27,6 +28,7 @@
 <button class="art-button desktop-sample" type="button" data-open-image="3" aria-label="Enlarge Check Before You Share · Page 48"><img src="assets/books/world-literacy/sample-48.webp" alt="Check Before You Share · Page 48" loading="lazy"></button>
 <button class="art-button desktop-sample" type="button" data-open-image="4" aria-label="Enlarge Compare Purpose and Perspective · Page 89"><img src="assets/books/world-literacy/sample-89.webp" alt="Compare Purpose and Perspective · Page 89" loading="lazy"></button>
 </div>
+<div class="preview-action"><button class="view-inside" type="button" aria-haspopup="dialog" aria-controls="book-video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2 14 8 4 14Z"/></svg>View inside</button></div>
 <p class="gallery-tip">Tap the cover or a sample page to enlarge <svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="#de008c" stroke-width="1.8"><path d="M4 12 12 4M4 4h8v8"/></svg></p>
 <p class="mobile-highlights"><span>Read closely · Find your voice</span><br>Explore ideas, evidence and creative writing.</p>
 </section>
@@ -48,4 +50,19 @@
 <dialog class="shop-dialog" id="shop-dialog" aria-labelledby="country-title"><h2 id="country-title"></h2><p id="country-message"></p><button type="button" id="close-country">Back to the book</button></dialog>
 <script type="application/json" id="book-data">{"id": "world-literacy", "title": "K-pop Literacy — World Tour", "images": [{"src": "assets/world-literacy.webp", "title": "K-pop Literacy — World Tour — original cover"}, {"src": "assets/books/world-literacy/sample-9.webp", "title": "Word Families and a Press Release · Page 9"}, {"src": "assets/books/world-literacy/sample-68.webp", "title": "Plan an Interview with Room to Listen · Page 68"}, {"src": "assets/books/world-literacy/sample-48.webp", "title": "Check Before You Share · Page 48"}, {"src": "assets/books/world-literacy/sample-89.webp", "title": "Compare Purpose and Perspective · Page 89"}]}</script>
 <script src="assets/book-detail.js?v=regional-links-20261107" defer></script>
+<dialog id="book-video" class="video-dialog" aria-label="K-pop Literacy — World Tour preview">
+  <div class="video-tools">
+    <button type="button" id="inspect-spread">Inspect spread</button>
+    <button type="button" id="close-preview" autofocus>Close preview</button>
+  </div>
+  <video controls playsinline muted preload="none" aria-label="Silent book flip-through" data-src="media/world-literacy/film.mp4?v=ab8831c1d831" data-poster="media/world-literacy/poster.jpg?v=3d698227b4e9"></video>
+  <p class="video-message" role="status" hidden></p>
+</dialog>
+<dialog data-spread-dir="media/world-literacy/" data-book-title="K-pop Literacy — World Tour" class="spread-dialog" aria-labelledby="spread-title">
+  <div class="video-tools"><span id="spread-title"></span><button type="button" id="close-spread" autofocus>Back to preview</button></div>
+  <div class="spread-scroll" tabindex="0"><img alt=""></div>
+  <div class="spread-nav"><button type="button" id="prev-spread">Previous</button><button type="button" id="zoom-spread" aria-pressed="false">Zoom in</button><button type="button" id="next-spread">Next</button></div>
+</dialog>
+<script src="assets/preview-draft.js" defer></script>
+<script src="assets/preview-align.js" defer></script>
 </body></html>

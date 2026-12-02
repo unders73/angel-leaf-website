@@ -10,8 +10,9 @@
 <link rel="stylesheet" href="assets/book-detail.css?v=border-back-20261107">
 <!-- Metricool website analytics -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ef2a3f388c068fb5308edbf66da652e0"})});</script>
+<link rel="stylesheet" href="assets/preview-draft.css">
 </head>
-<body data-book="activity" style="--frame:url('books/activity/frame.webp');--band:#bc1688;--edge:#b02e91;--wash:#fff0fa;--eyebrow:#e3b6ff;--series-max:30px;--series-mobile:26px">
+<body class="gallery-preview" data-book="activity" style="--frame:url('books/activity/frame.webp');--band:#bc1688;--edge:#b02e91;--wash:#fff0fa;--eyebrow:#e3b6ff;--series-max:30px;--series-mobile:26px">
 <main class="page">
 <header class="masthead">
 <a class="back" href="activity.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 5-7 7 7 7M7 12h14"/></svg><span>Back<span class="full"> to collection</span></span></a>
@@ -27,6 +28,7 @@
 <button class="art-button desktop-sample" type="button" data-open-image="3" aria-label="Enlarge Dance Practice Detective · Page 9"><img src="assets/books/activity/sample-9.webp" alt="Dance Practice Detective · Page 9" loading="lazy"></button>
 <button class="art-button desktop-sample" type="button" data-open-image="4" aria-label="Enlarge Encore Route · Page 49"><img src="assets/books/activity/sample-49.webp" alt="Encore Route · Page 49" loading="lazy"></button>
 </div>
+<div class="preview-action"><button class="view-inside" type="button" aria-haspopup="dialog" aria-controls="book-video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2 14 8 4 14Z"/></svg>View inside</button></div>
 <p class="gallery-tip">Tap the cover or a sample page to enlarge <svg aria-hidden="true" viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="#de008c" stroke-width="1.8"><path d="M4 12 12 4M4 4h8v8"/></svg></p>
 <p class="mobile-highlights"><span>Puzzles · Quizzes · Creative challenges</span><br>Colour, solve and make it your own.</p>
 </section>
@@ -48,4 +50,19 @@
 <dialog class="shop-dialog" id="shop-dialog" aria-labelledby="country-title"><h2 id="country-title"></h2><p id="country-message"></p><button type="button" id="close-country">Back to the book</button></dialog>
 <script type="application/json" id="book-data">{"id": "activity", "title": "K-pop Activity Book", "images": [{"src": "assets/activity.webp", "title": "K-pop Activity Book — original cover"}, {"src": "assets/books/activity/sample-5.webp", "title": "First Group Word Search · Page 5"}, {"src": "assets/books/activity/sample-25.webp", "title": "Stage Outfit Studio · Page 25"}, {"src": "assets/books/activity/sample-9.webp", "title": "Dance Practice Detective · Page 9"}, {"src": "assets/books/activity/sample-49.webp", "title": "Encore Route · Page 49"}]}</script>
 <script src="assets/book-detail.js?v=regional-links-20261107" defer></script>
+<dialog id="book-video" class="video-dialog" aria-label="K-pop Activity Book preview">
+  <div class="video-tools">
+    <button type="button" id="inspect-spread">Inspect spread</button>
+    <button type="button" id="close-preview" autofocus>Close preview</button>
+  </div>
+  <video controls playsinline muted preload="none" aria-label="Silent book flip-through" data-src="media/activity/film.mp4?v=ac6dceb41850" data-poster="media/activity/poster.jpg?v=2a197a5db3b3"></video>
+  <p class="video-message" role="status" hidden></p>
+</dialog>
+<dialog data-spread-dir="media/activity/" data-book-title="K-pop Activity Book" class="spread-dialog" aria-labelledby="spread-title">
+  <div class="video-tools"><span id="spread-title"></span><button type="button" id="close-spread" autofocus>Back to preview</button></div>
+  <div class="spread-scroll" tabindex="0"><img alt=""></div>
+  <div class="spread-nav"><button type="button" id="prev-spread">Previous</button><button type="button" id="zoom-spread" aria-pressed="false">Zoom in</button><button type="button" id="next-spread">Next</button></div>
+</dialog>
+<script src="assets/preview-draft.js" defer></script>
+<script src="assets/preview-align.js" defer></script>
 </body></html>

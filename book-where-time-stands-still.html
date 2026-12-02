@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/colouring-book.css?v=consistent-20261117">
 <!-- Metricool website analytics -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ef2a3f388c068fb5308edbf66da652e0"})});</script>
+<link rel="stylesheet" href="assets/preview-draft.css">
 </head>
 <body class="colouring-purchase" data-book="where-time-stands-still" style="--frame:url('colouring/rustic-botanical-frame-dense.webp');--band:#8a5b2e;--edge:#997344;--wash:#f6edd9;--cover-ratio:1043/1426">
 <main class="page">
@@ -21,7 +22,8 @@
 </header>
 <section class="hero" aria-labelledby="book-title">
 <div class="intro"><p class="eyebrow">A LITTLE TIME FOR YOURSELF</p><h1 id="book-title">Where Time<br>Stands Still</h1><p class="series">Curious Wonderings</p><p class="tagline">An invitation to slow down,<br>add colour, and enjoy the moment.</p><ul class="features"><li><span class="feature-icon" aria-hidden="true">❧</span><span>Nostalgic scenes to colour</span></li><li><span class="feature-icon" aria-hidden="true">❧</span><span>A little time for reflection</span></li><li><span class="feature-icon" aria-hidden="true">❧</span><span>A thoughtful gift,<br>or a moment for yourself</span></li></ul></div>
-<div class="gallery" aria-label="Original book cover"><button class="art-button" type="button" data-open-image="0" aria-label="Enlarge Where Time Stands Still cover"><svg class="cover-image" viewBox="60 0 1043 1426" role="img" aria-label="Where Time Stands Still — approved front cover"><defs><clipPath id="print-front"><rect x="60" y="0" width="1043" height="1426"/></clipPath></defs><image href="assets/colouring/where-time-stands-still-complete.webp" width="1103" height="1426" clip-path="url(#print-front)"/></svg></button></div><p class="gallery-tip">Tap the cover to take a closer look</p></section>
+<div class="gallery" aria-label="Original book cover"><button class="art-button" type="button" data-open-image="0" aria-label="Enlarge Where Time Stands Still cover"><svg class="cover-image" viewBox="60 0 1043 1426" role="img" aria-label="Where Time Stands Still — approved front cover"><defs><clipPath id="print-front"><rect x="60" y="0" width="1043" height="1426"/></clipPath></defs><image href="assets/colouring/where-time-stands-still-complete.webp" width="1103" height="1426" clip-path="url(#print-front)"/></svg></button></div><div class="preview-action"><button class="view-inside" type="button" aria-haspopup="dialog" aria-controls="book-video"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2 14 8 4 14Z"/></svg>View inside</button></div>
+<p class="gallery-tip">Tap the cover to take a closer look</p></section>
 <section class="market" aria-labelledby="store-title"><h2 id="store-title" aria-label="Choose your Amazon store"><span>Choose your</span> <span class="amazon-wordmark"><img class="amazon-logo" src="assets/amazon-logo.svg" alt="Amazon"></span> <span>store</span></h2><p class="market-help">Select your country for buying options.</p>
 <div class="countries">
 <a class="country" data-country="United Kingdom" href="https://www.amazon.co.uk/dp/B0HRV6P7GL"><img class="flag" src="assets/proof-literacy/flag-8.png" alt=""><span class="country-name">United Kingdom</span><span class="arrow" aria-hidden="true">›</span></a>
@@ -40,4 +42,18 @@
 <dialog class="shop-dialog" id="shop-dialog" aria-labelledby="country-title"><h2 id="country-title"></h2><p id="country-message"></p><button type="button" id="close-country">Back to the book</button></dialog>
 <script type="application/json" id="book-data">{"id": "where-time-stands-still", "title": "Where Time Stands Still", "images": [{"src": "assets/colouring/where-time-stands-still-complete.webp", "title": "Where Time Stands Still \u2014 original cover"}]}</script>
 <script src="assets/book-detail.js?v=regional-links-20261107" defer></script>
+<dialog id="book-video" class="video-dialog" aria-label="Where Time Stands Still preview">
+  <div class="video-tools">
+    <button type="button" id="inspect-spread">Inspect spread</button>
+    <button type="button" id="close-preview" autofocus>Close preview</button>
+  </div>
+  <video controls playsinline muted preload="none" aria-label="Silent book flip-through" data-src="media/where-time-stands-still/film.mp4?v=065424dd17d6" data-poster="media/where-time-stands-still/poster.jpg?v=19a3d49eb757"></video>
+  <p class="video-message" role="status" hidden></p>
+</dialog>
+<dialog data-spread-dir="media/where-time-stands-still/" data-book-title="Where Time Stands Still" class="spread-dialog" aria-labelledby="spread-title">
+  <div class="video-tools"><span id="spread-title"></span><button type="button" id="close-spread" autofocus>Back to preview</button></div>
+  <div class="spread-scroll" tabindex="0"><img alt=""></div>
+  <div class="spread-nav"><button type="button" id="prev-spread">Previous</button><button type="button" id="zoom-spread" aria-pressed="false">Zoom in</button><button type="button" id="next-spread">Next</button></div>
+</dialog>
+<script src="assets/preview-draft.js" defer></script>
 </body></html>
