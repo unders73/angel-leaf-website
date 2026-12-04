@@ -1,5 +1,5 @@
-.children-purchase{--frame-desktop:url("dino-desktop.webp");--frame-mobile:url("dino-mobile.webp");--paper:#fffaf0}
-.children-purchase[data-theme="garden"]{--frame-desktop:url("garden-desktop.webp");--frame-mobile:url("garden-mobile.webp");--paper:#fffaf1}
+.children-purchase{--frame-desktop:url("dino-desktop.webp?v=2");--frame-mobile:url("dino-mobile.webp?v=2");--frame-landscape:url("dino-landscape.webp?v=2");--paper:#fffaf0}
+.children-purchase[data-theme="garden"]{--frame-desktop:url("garden-desktop.webp?v=2");--frame-mobile:url("garden-mobile.webp?v=2");--frame-landscape:url("garden-landscape.webp?v=2");--paper:#fffaf1}
 .children-purchase .page{background:var(--paper);padding-inline:clamp(65px,8vw,132px);padding-bottom:clamp(27px,6svh,57px)}
 .children-purchase .page::before{border:0;border-image:none;background:var(--frame-desktop) center / 100% 100% no-repeat}
 .children-purchase .page::after{content:none}
@@ -13,5 +13,8 @@
 .children-purchase .market:before{border-color:#9faa7a}
 .children-purchase .shop-dialog .upcoming-markets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 23px;margin:14px 0 0;padding:0;list-style:none;text-align:left}
 .children-purchase .video-dialog[open],.children-purchase .spread-dialog[open]{background:#243b2f}
-@media(max-width:700px){.children-purchase .page{padding-inline:clamp(27px,8vw,52px);padding-bottom:clamp(24px,5svh,44px)}.children-purchase .page::before{background-image:var(--frame-mobile)}}
+@media(max-width:700px){.children-purchase .page{padding-inline:clamp(27px,8vw,52px);padding-bottom:clamp(24px,5svh,44px)}}
 @media (orientation:landscape) and (max-height:510px) and (max-width:1000px){.children-purchase .page{padding-inline:5.5%;padding-bottom:6svh}}
+
+@media (max-width:700px), (orientation:portrait) and (max-width:900px){.children-purchase .page::before{background-image:var(--frame-mobile)}}
+@media (orientation:landscape) and (max-height:510px) and (max-width:1000px){.children-purchase .page::before{background-image:var(--frame-landscape)}}
