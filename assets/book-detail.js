@@ -27,6 +27,11 @@ document.querySelectorAll('[data-country]').forEach(b=>b.addEventListener('click
   if(extra.length){
    message.append('Choose your Amazon store. Amazon confirms availability and delivery.');
    for(const [name,value] of extra)appendStoreOption(message,name,safeStoreLink(value));
+  }else if(book.upcomingMarkets){
+   message.append('Amazon links are coming soon for these stores.');
+   const list=document.createElement('ul');list.className='upcoming-markets';
+   for(const name of book.upcomingMarkets.filter(name=>!primary.has(name))){const li=document.createElement('li');li.textContent=name;list.append(li)}
+   message.append(list);
   }else message.textContent='Additional country purchasing links are coming soon.';
  }else message.textContent='The '+country+' purchasing link for '+book.title+' is coming soon. Please check back.';
  shopDialog.showModal();
