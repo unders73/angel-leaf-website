@@ -28,7 +28,7 @@ def run(args, cwd=None):
         log = Path(cwd or ".") / "firebase-debug.log"
         if log.exists():
             for line in log.read_text(errors="replace").splitlines():
-                match = re.search(r"(?:TypeError|Error|FirebaseError|ReferenceError): ([^\\n]{1,230})", line)
+                match = re.search(r"(?:TypeError|Error|FirebaseError|ReferenceError): (.{1,500})", line)
                 if match:
                     safe = re.sub(r"[a-zA-Z0-9._=-]{35,}", "[omitted]", match[1])
                     print("CLI exception:", safe, flush=True)
