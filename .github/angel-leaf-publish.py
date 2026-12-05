@@ -14,14 +14,21 @@ REQUEST = json.loads(Path(".github/angel-leaf-request.json").read_text())
 
 def run(args, cwd=None):
     result = subprocess.run(args, cwd=cwd, stdout=subprocess.PIPE, text=True)
-    if result.returncode:
-        if args[0] == CLI:
+    if args[0] == CLI:
+        # The CLI can print notices before its JSON response.
+        for start in re.finditer(r"(?m)^\s*\{", result.stdout):
             try:
-                message = json.loads(result.stdout).get('error', 'No Firebase error description')
+                reply, _ = json.JSONDecoder().raw_decode(result.stdout[start.start():].lstrip())
             except ValueError:
-                message = 'Firebase returned an unreadable response'
-            raise SystemExit('Firebase error: ' + str(message))
-        result.check_returncode()
+                continue
+            if isinstance(reply, dict) and "status" in reply:
+                if result.returncode or reply["status"] != "success":
+                    raise SystemExit("Firebase error: " + str(reply.get("error", reply["status"])))
+                return json.dumps(reply)
+        diagnostic = [line for line in result.stdout.splitlines() if re.search(
+            r"error|permission|failed|denied|quota|requires|unable|deprecated|not supported|billing", line, re.I)]
+        raise SystemExit("Firebase CLI diagnostic: " + " ".join(diagnostic)[:2000])
+    result.check_returncode()
     return result.stdout.strip()
 
 
