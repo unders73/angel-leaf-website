@@ -25,6 +25,14 @@ def run(args, cwd=None):
                 if result.returncode or reply["status"] != "success":
                     raise SystemExit("Firebase error: " + str(reply.get("error", reply["status"])))
                 return json.dumps(reply)
+        log = Path(cwd or ".") / "firebase-debug.log"
+        if log.exists():
+            for line in log.read_text(errors="replace").splitlines():
+                match = re.search(r"(?:TypeError|Error|FirebaseError|ReferenceError): ([^\\n]{1,230})", line)
+                if match:
+                    safe = re.sub(r"[a-zA-Z0-9._=-]{35,}", "[omitted]", match[1])
+                    print("CLI exception:", safe, flush=True)
+        print("CLI status:", result.returncode, "output length:", len(result.stdout), flush=True)
         diagnostic = [line for line in result.stdout.splitlines() if re.search(
             r"error|permission|failed|denied|quota|requires|unable|deprecated|not supported|billing", line, re.I)]
         raise SystemExit("Firebase CLI diagnostic: " + " ".join(diagnostic)[:2000])
@@ -33,7 +41,7 @@ def run(args, cwd=None):
 
 
 def firebase(*args, cwd=None):
-    output = run([CLI, *args, "--project", PROJECT, "--non-interactive", "--json"], cwd)
+    output = run([CLI, *args, "--project", PROJECT, "--non-interactive", "--debug", "--json"], cwd)
     return json.loads(output).get("result")
 
 
