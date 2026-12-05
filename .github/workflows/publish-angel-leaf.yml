@@ -32,7 +32,7 @@ jobs:
         env:
           GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.google.outputs.auth_token }}
         run: |
-          curl -sS -o "$RUNNER_TEMP/hosting-read.json" -w 'Hosting HTTP status %{http_code}\n' --oauth2-bearer "$GOOGLE_OAUTH_ACCESS_TOKEN" 'https://firebasehosting.googleapis.com/v1beta1/projects/835432766395/sites/angelleaf/channels/live'
+          curl -sS -o "$RUNNER_TEMP/hosting-read.json" -w 'Hosting HTTP status %{http_code}\n' -H "Authorization: Bearer $GOOGLE_OAUTH_ACCESS_TOKEN" 'https://firebasehosting.googleapis.com/v1beta1/projects/835432766395/sites/angelleaf/channels/live'
           python3 -c 'import json,os,pathlib; d=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"hosting-read.json").read_text()); print("Hosting read:", d.get("error",{}).get("message") or d.get("release",{}).get("version",{}).get("name"))'
       - name: Run the requested Hosting operation
         run: python3 .github/angel-leaf-publish.py
