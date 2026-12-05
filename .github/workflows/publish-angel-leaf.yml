@@ -19,7 +19,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install the Firebase CLI
-        run: npm install --prefix "$RUNNER_TEMP/cli" --no-fund --no-audit firebase-tools@15.37.0
+        run: |
+          npm exec --yes --package=npm@10.9.3 -- npm install --prefix "$RUNNER_TEMP/cli" --no-fund --no-audit firebase-tools@15.37.0
+          "$RUNNER_TEMP/cli/node_modules/.bin/firebase" --version
       - name: Authenticate to Angel Leaf Hosting
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
         with:
