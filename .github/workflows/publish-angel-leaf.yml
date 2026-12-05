@@ -27,24 +27,7 @@ jobs:
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
         with:
           project_id: angelleaf
+          service_account: angel-leaf-hosting-release@angelleaf.iam.gserviceaccount.com
           workload_identity_provider: projects/835432766395/locations/global/workloadIdentityPools/angel-leaf-release/providers/github
-      - name: Check effective project permissions
-        env:
-          GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.google.outputs.auth_token }}
-        run: |
-          python3 - <<'PY'
-          import os, requests
-          scopes = ['firebasehosting.sites.update', 'firebase.projects.get', 'apikeys.keys.get', 'serviceusage.services.use', 'serviceusage.services.get']
-          headers={'Authorization':'Bearer '+os.environ['GOOGLE_OAUTH_ACCESS_TOKEN']}
-          response=requests.post('https://cloudresourcemanager.googleapis.com/v1/projects/angelleaf:testIamPermissions',headers=headers,json={'permissions':scopes},timeout=20)
-          data=response.json()
-          print('IAM effective permissions:', response.status_code, data.get('permissions', []), data.get('error',{}).get('message',''))
-          PY
-      - name: Read Hosting release using the Google identity
-        env:
-          GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.google.outputs.auth_token }}
-        run: |
-          curl -sS -o "$RUNNER_TEMP/hosting-read.json" -w 'Hosting HTTP status %{http_code}\n' -H "Authorization: Bearer $GOOGLE_OAUTH_ACCESS_TOKEN" 'https://firebasehosting.googleapis.com/v1beta1/projects/835432766395/sites/angelleaf/channels/live'
-          python3 -c 'import json,os,pathlib; d=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"hosting-read.json").read_text()); print("Hosting read:", d.get("error",{}).get("message") or d.get("release",{}).get("version",{}).get("name"), [(x.get("reason"),x.get("domain")) for x in d.get("error",{}).get("details",[])])'
       - name: Run the requested Hosting operation
         run: python3 .github/angel-leaf-publish.py
