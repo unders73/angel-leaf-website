@@ -224,6 +224,22 @@
       "Sweden": "https://www.amazon.se/dp/B0HT7ZNBLH",
       "Belgium": "https://www.amazon.com.be/dp/B0HT7ZNBLH",
       "Japan": "https://www.amazon.co.jp/dp/B0HT7ZNBLH"
+    },
+    "the-garden-post": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HV1SSZKF",
+      "United States": "https://www.amazon.com/dp/B0HV1SSZKF",
+      "Canada": "https://www.amazon.ca/dp/B0HV1SSZKF",
+      "Australia": "https://www.amazon.com.au/dp/B0HV1SSZKF",
+      "Ireland": "https://www.amazon.ie/dp/B0HV1SSZKF",
+      "Germany": "https://www.amazon.de/dp/B0HV1SSZKF",
+      "France": "https://www.amazon.fr/dp/B0HV1SSZKF",
+      "Spain": "https://www.amazon.es/dp/B0HV1SSZKF",
+      "Italy": "https://www.amazon.it/dp/B0HV1SSZKF",
+      "Netherlands": "https://www.amazon.nl/dp/B0HV1SSZKF",
+      "Poland": "https://www.amazon.pl/dp/B0HV1SSZKF",
+      "Sweden": "https://www.amazon.se/dp/B0HV1SSZKF",
+      "Belgium": "https://www.amazon.com.be/dp/B0HV1SSZKF",
+      "Japan": "https://www.amazon.co.jp/dp/B0HV1SSZKF"
     }
   },
   "international_routes": {
