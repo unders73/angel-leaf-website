@@ -240,6 +240,22 @@
       "Sweden": "https://www.amazon.se/dp/B0HV1SSZKF",
       "Belgium": "https://www.amazon.com.be/dp/B0HV1SSZKF",
       "Japan": "https://www.amazon.co.jp/dp/B0HV1SSZKF"
+    },
+    "dinosaurs-at-play": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HV8D78D3",
+      "United States": "https://www.amazon.com/dp/B0HV8D78D3",
+      "Canada": "https://www.amazon.ca/dp/B0HV8D78D3",
+      "Australia": "https://www.amazon.com.au/dp/B0HV8D78D3",
+      "Ireland": "https://www.amazon.ie/dp/B0HV8D78D3",
+      "Germany": "https://www.amazon.de/dp/B0HV8D78D3",
+      "France": "https://www.amazon.fr/dp/B0HV8D78D3",
+      "Spain": "https://www.amazon.es/dp/B0HV8D78D3",
+      "Italy": "https://www.amazon.it/dp/B0HV8D78D3",
+      "Netherlands": "https://www.amazon.nl/dp/B0HV8D78D3",
+      "Poland": "https://www.amazon.pl/dp/B0HV8D78D3",
+      "Sweden": "https://www.amazon.se/dp/B0HV8D78D3",
+      "Belgium": "https://www.amazon.com.be/dp/B0HV8D78D3",
+      "Japan": "https://www.amazon.co.jp/dp/B0HV8D78D3"
     }
   },
   "international_routes": {
