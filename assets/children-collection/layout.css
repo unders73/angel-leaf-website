@@ -87,7 +87,14 @@ h1{max-width:270px;margin:auto;font-size:clamp(27px,7.8vw,35px);line-height:1.01
 .garden-book .meta{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 
 @media (min-width:701px) and (max-width:1199px){
-  .garden-book .meta{flex-direction:row;align-items:center;gap:9px}
+  .garden-book .meta{
+    flex-direction:row;
+    align-items:center;
+    gap:9px;
+    background:var(--paper);
+    border-radius:1em;
+    padding-left:6px;
+  }
 }
 @media (min-width:701px) and (max-width:800px){
   .slot .meta{gap:4px}
