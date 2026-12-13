@@ -100,3 +100,10 @@ h1{max-width:270px;margin:auto;font-size:clamp(27px,7.8vw,35px);line-height:1.01
   .slot .meta{gap:4px}
   .slot .inside{padding-inline:5px}
 }
+
+@media (min-width:701px) and (max-width:940px){
+  .range[data-range="1"] .slot{grid-template-columns:minmax(0,1fr)}
+  .range[data-range="1"] .meta{max-width:100%}
+  .range[data-range="1"] .title{white-space:normal;text-align:center;text-wrap:balance;font-size:13px;line-height:1}
+  .range[data-range="1"] .inside{flex:none}
+}
