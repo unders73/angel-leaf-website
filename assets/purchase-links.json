@@ -256,6 +256,38 @@
       "Sweden": "https://www.amazon.se/dp/B0HV8D78D3",
       "Belgium": "https://www.amazon.com.be/dp/B0HV8D78D3",
       "Japan": "https://www.amazon.co.jp/dp/B0HV8D78D3"
+    },
+    "dinosaurs-on-the-move": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HVX9DPBL",
+      "United States": "https://www.amazon.com/dp/B0HVX9DPBL",
+      "Canada": "https://www.amazon.ca/dp/B0HVX9DPBL",
+      "Australia": "https://www.amazon.com.au/dp/B0HVX9DPBL",
+      "Ireland": "https://www.amazon.ie/dp/B0HVX9DPBL",
+      "Germany": "https://www.amazon.de/dp/B0HVX9DPBL",
+      "France": "https://www.amazon.fr/dp/B0HVX9DPBL",
+      "Spain": "https://www.amazon.es/dp/B0HVX9DPBL",
+      "Italy": "https://www.amazon.it/dp/B0HVX9DPBL",
+      "Netherlands": "https://www.amazon.nl/dp/B0HVX9DPBL",
+      "Poland": "https://www.amazon.pl/dp/B0HVX9DPBL",
+      "Sweden": "https://www.amazon.se/dp/B0HVX9DPBL",
+      "Belgium": "https://www.amazon.com.be/dp/B0HVX9DPBL",
+      "Japan": "https://www.amazon.co.jp/dp/B0HVX9DPBL"
+    },
+    "the-woodland-post": {
+      "United Kingdom": "https://www.amazon.co.uk/dp/B0HVX6Y5WH",
+      "United States": "https://www.amazon.com/dp/B0HVX6Y5WH",
+      "Canada": "https://www.amazon.ca/dp/B0HVX6Y5WH",
+      "Australia": "https://www.amazon.com.au/dp/B0HVX6Y5WH",
+      "Ireland": "https://www.amazon.ie/dp/B0HVX6Y5WH",
+      "Germany": "https://www.amazon.de/dp/B0HVX6Y5WH",
+      "France": "https://www.amazon.fr/dp/B0HVX6Y5WH",
+      "Spain": "https://www.amazon.es/dp/B0HVX6Y5WH",
+      "Italy": "https://www.amazon.it/dp/B0HVX6Y5WH",
+      "Netherlands": "https://www.amazon.nl/dp/B0HVX6Y5WH",
+      "Poland": "https://www.amazon.pl/dp/B0HVX6Y5WH",
+      "Sweden": "https://www.amazon.se/dp/B0HVX6Y5WH",
+      "Belgium": "https://www.amazon.com.be/dp/B0HVX6Y5WH",
+      "Japan": "https://www.amazon.co.jp/dp/B0HVX6Y5WH"
     }
   },
   "international_routes": {
