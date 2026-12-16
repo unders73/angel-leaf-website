@@ -1,5 +1,6 @@
 {
-  "operation": "preview",
+  "operation": "promote",
   "approved_commit": "fc5abe81baabb0b23444cba62fa72e489a947aa4",
-  "expected_live_version": "projects/angelleaf/sites/angelleaf/versions/924c8f9710feac3b"
+  "expected_live_version": "projects/angelleaf/sites/angelleaf/versions/924c8f9710feac3b",
+  "verified_preview_version": "7ef361929ed623c0"
 }
