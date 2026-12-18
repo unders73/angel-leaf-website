@@ -1,0 +1,22 @@
+/* One return control across collection, guide and book pages.
+   Each page keeps its own masthead placement. */
+html body a[href].back,html body a[href].guide-next{
+ display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+ white-space:nowrap;gap:7px;padding:9px 13px;border:1px solid #bac7a8;
+ border-radius:24px;background:#fffdf7;color:#3e5b32;text-decoration:none;
+ font:600 12px/14px Arial,sans-serif;letter-spacing:normal
+}
+html body a[href].back svg,html body a[href].guide-next svg{width:14px;height:14px;flex:none}
+html body a[href].back .full{display:inline}
+html body a[href].back:hover,html body a[href].guide-next:hover{background:#f0f3e6}
+html body a[href].back:focus-visible,html body a[href].guide-next:focus-visible{outline:3px solid #8d773a;outline-offset:3px}
+nav.guide-nav{box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:6px;max-width:1110px;margin:auto;padding:6px clamp(12px,3vw,34px)}
+nav.guide-nav a.guide-next svg{transform:rotate(180deg)}
+@media(max-width:760px){
+ html body a[href].back,html body a[href].guide-next{padding:7px 9px;gap:4px;font-size:10px}
+ html body a[href].back .full{display:none}
+}
+a.back .compact-label{display:none}
+@media(max-width:760px){
+ a.back .compact-label{display:inline}
+}
